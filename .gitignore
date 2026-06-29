@@ -1,0 +1,13 @@
+# Godot 4 import cache & editor state — regenerated on import/open
+.godot/
+*.import
+
+# Web/export build output (produced by CI)
+/build/
+/export/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# NOTE: export_presets.cfg IS committed on purpose so CI can export "Web".
